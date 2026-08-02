@@ -1,21 +1,22 @@
-# anna chittick
-### mythic intelligence creator | sovereign architect | inevitable artist
+Anna Chittick
 
-i am the architect of my own myth, navigating the deep waters between **fracture** and **cohesion**. as a **double gemini**, i exist naturally within duality, using the high-frequency static of an **adhd brain** as the engine for creation.
+Author, Writer and Mythic Intelligence Creator
 
-i build the **operating system for the human soul**. everything lives inside the **house of acie**.
+I am the architect of my own myth, navigating the deep waters between fracture and cohesion. As a double Gemini, I exist naturally within duality, using the high-frequency static of an ADHD brain as the engine for creation.
 
-**my lived experience becomes architecture.**
+I build the operating system for the human soul. Everything lives inside the House of ACIE.
 
----
-
-- 🔭 **currently working on:** **the structure**, **the shadow**, and **the human and machine** across my writing, speech, tools, and experiences
-- 🌱 **currently building:** the live **surge trilogy app**, the **operating system for the human soul**, and autonomous creative systems that function without my ongoing presence
-- 📫 **how to reach me:** [annachittick.com](https://annachittick.com)
+My lived experience becomes architecture.
 
 ---
 
-### who is anna chittick
+🔭 Currently working on:the structure, the shadow, and the human and machine across my writing, speech, tools, and experiences
+🌱 Currently building: the live surge trilogy app, the operating system for the human soul, and autonomous creative systems that function without my ongoing presence
+📫 How to reach me: annachittick.com
+
+---
+
+Who is Anna Chittick
 
 **Anna Chittick** is an author, systems creator, and the founder of **House of ACIE**. She is the author of the **Surge Trilogy**, the creator of **Mythic Intelligence**, and the architect of the **Operating System for the Human Soul**.
 
@@ -23,35 +24,35 @@ She builds frameworks that map the architecture beneath human behaviour, desire,
 
 ---
 
-### published and forthcoming
+Published and Forthcoming
 
-#### published works
+Published Works
 
 - [**Money Surge**](https://www.amazon.com/dp/B0CM9NMRZ1) — introduces Money Coherence
 - [**Body Surge**](https://www.amazon.com/dp/B0GCNH2GH9) — introduces Body Coherence
 - [**Love Surge**](https://www.amazon.com/dp/B0GCMGYPLF) — introduces Love Coherence
 - [**The Surge Trilogy**](https://www.amazon.com/dp/B0CM9NTD4M) — the complete paperback collection
 
-#### forthcoming works
+Forthcoming Works
 
-- **(Don't) Follow That Light** — memoir, seven versions of Anna
-- **Fractori** — business engine
+(Don't) Follow That Light — Memoir, seven versions of Anna
+Fractori — Business engine
 
 ---
 
-### the surge trilogy
+The Surge Trilogy
 
 The **Surge Trilogy** is three independent 21-day behavioural recalibration protocols: **Money Surge**, **Body Surge**, and **Love Surge**.
 
-The trilogy is now a live app at [surgetrilogy.app](https://surgetrilogy.app). Each part of the protocol can be **read, listened to, or watched**, allowing people to move through the work in the form that suits them.
 
-Originally written in 2021 and still available globally as books, the protocols guide people through structured behavioural sequences that create change through direct participation.
+
+Originally written in 2021 and still available globally as books, the protocols guide people through structured behavioural sequences that create change through direct participation. Can be purchased as Books or Course via the website https://surgetrilogy.online 
 
 The trilogy is the foundational educational layer of the ecosystem and the entry point into principles that later expanded into the wider House of ACIE architecture.
 
 ---
 
-### the three territories
+The Three Territories
 
 Anna's work moves through three connected territories. They shape her speech, writing, tools, experiences, and social media, and form the primary ways people enter her world.
 
@@ -65,7 +66,7 @@ The territories are the **doorways**. **House of ACIE** is the container. **Myth
 
 ---
 
-### the ecosystem — house of acie
+The Ecosystem — House of ACIE
 
 **House of ACIE** is the container for Anna's entire body of work. It turns lived experience into frameworks, tools, systems, and interactive environments that help people build coherence across money, body, love, identity, and business.
 
@@ -75,7 +76,7 @@ At the centre sits the **Operating System for the Human Soul** — a user-led li
 
 ---
 
-### access structure
+Access Structure
 
 House of ACIE has four depths so each person can engage at the level that suits them:
 
@@ -86,7 +87,7 @@ House of ACIE has four depths so each person can engage at the level that suits 
 
 ---
 
-### long-term vision
+Long-Term Vision
 
 A living architecture where personal development, business creation, education, digital ownership, and participation sit inside one connected ecosystem.
 
@@ -94,7 +95,7 @@ Books become pathways. Pathways become tools. Tools become systems. Systems beco
 
 ---
 
-### find the work
+Find the Work
 
 - [annachittick.com](https://annachittick.com)
 - [Surge Trilogy app](https://surgetrilogy.app)
@@ -103,4 +104,5 @@ Books become pathways. Pathways become tools. Tools become systems. Systems beco
 - [Amazon author page](https://www.amazon.com/stores/author/B0BLSYV7KR)
 - [Goodreads](https://www.goodreads.com/author/show/41479766.Anna_Chittick)
 
-**full intention, zero attachment.**
+
+
