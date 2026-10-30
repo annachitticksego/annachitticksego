@@ -1,69 +1,47 @@
 # House of ACIE canon status
 
-This project is the local working copy of the public GitHub repository [`annachitticksego/annachitticksego`](https://github.com/annachitticksego/annachitticksego).
+This project is the working copy of the public GitHub profile repository [`annachitticksego/annachitticksego`](https://github.com/annachitticksego/annachitticksego).
 
 ## Baseline
 
-- Audited: 23 July 2026 (Australia/Brisbane)
-- GitHub baseline commit: `8536c2c` (`Add current whitepaper.html to repo`)
-- GitHub baseline date: 20 July 2026
-- Source files recovered: `README.md` and `whitepaper.html`
-- Canon authority used for reconciliation: `whitepaper.html`
+- Audited: 30 October 2026 (Australia/Brisbane)
+- Previous audit: 23 July 2026
+- Canon authority: Anna's direct instruction & canonical live site `annachittick.com`
+- Primary public showcase: `README.md`
 
-## Current state
+## Current state — 30 October 2026
 
-- `whitepaper.html` and `README.md` have been revised locally with Anna's direction of 23 July 2026.
-- The Surge Trilogy is now a course and can be found through https://surgetrilogy.online with read, listen, and watch formats. Current pricing belongs on the app and is not part of the enduring canon.
-- The Operating System for the Human Soul is live at `https://oshs.online` and remains under active construction.
-- The Structure, The Shadow, and The Human and Machine are now the three connected territories of Anna's work. They shape her speech, writing, tools, experiences, and social media and are the primary entryways into her world.
-- The README retains the published works and ASIN links, the forthcoming works `(Don't) Follow That Light` and `Fractori`, the definitions of Mythic Intelligence and OSHS, the four-depth access structure, and primary links.
-- This canon update was prepared for publication to GitHub on 23 July 2026.
-
-## Canon update — 23 July 2026
-
-### The Structure
-
-The architecture beneath experience: the patterns, frameworks, systems, and tools that make the invisible usable.
-
-### The Shadow
-
-The hidden, rejected, contradictory, or unspoken parts of human experience that influence behaviour, identity, desire, and creation.
-
-### The Human and Machine
-
-The relationship between human experience and machine intelligence: how technology can extend authorship, expression, and creation without removing the human from the centre.
-
-Every piece of work may begin in one territory or move across all three. Together they hold the practical, mythic, embodied, and technological dimensions of the House of ACIE.
-
-## Editorial and entry system
-
-The three territories are lenses and entry points, not separate brands or temporary campaigns.
-
-- Every speech, piece of writing, social post, tool, or designed experience should be grounded in at least one territory.
-- A work may cross two or all three territories when the subject requires it.
-- The territory is the doorway into the work; it does not replace the House of ACIE identity.
-- **The territories are the doorways. House of ACIE is the container. Mythic Intelligence is the method. OSHS is the environment where the work becomes interactive.**
-
-This creates a consistent path into Anna's world while allowing the form, subject, and depth of each work to change.
+- **The Four Doors:** The entry system is organized into the Four Doors:
+  1. **Writing** (Surge Trilogy in paperback, audiobook, and courses; Substack publications; Memoir; Fractori)
+  2. **Art** (Original paintings, ink drawings, canvas prints, and collectible ACEOs via eBay and portfolio)
+  3. **Architecture** (Living digital systems, mythic models, and sovereign app infrastructure)
+  4. **Private Work** (Arcane Consigliere advisory: *The Edit* and *The Build*)
+- **Surge Trilogy Multi-Property Architecture:** Available globally as physical books, audiobooks, and courses across dedicated portals:
+  - Complete Hub: `https://surgetrilogy.online`
+  - Money Surge: `https://moneysurge.online`
+  - Body Surge: `https://bodysurge.online`
+  - Love Surge: `https://lovesurge.online`
+- **Publications & Voice:**
+  - *Human Patterns, Decoded* on Substack
+  - *Manifest Money, But Make It Hot* dedicated Substack section
+  - *Codex Collective & Intuitive Writing*
+  - *My Ego Says Hi* podcast streaming on Spotify
+- **Architecture & Sovereign Apps:**
+  - Public Frameworks: *OSHS* (`https://oshs.online`), *MT9* (`https://fracie.online`), *Mythos & 12 Ribs Archetypes*, *Luminous Oracle* with free live card draws (`https://annachittick.com/luminous`), and *Delulu Wealth*.
+  - Autonomous Sovereign Apps: *Raceya* (competitive intelligence & creator benchmark engine), *Talos* (private multi-agent engine), *Social Command Hub* (editorial distribution app), and *HPD Social Dispatcher* (sovereign 3-strike dispatcher).
+- **Forthcoming Titles:**
+  - *(Don't) Follow That Light* — Memoir tracking seven versions of Anna.
+  - *Fractori* — *"Build wealth, create assets, leave a legacy."* Business tool and foundational asset-creation architecture.
+- **Private Work Tiers:**
+  - *The Edit* — Three days of intensive private recalibration (`https://annachittick.com/theedit`).
+  - *The Build* — Twelve weeks of private 1-on-1 guidance (`https://annachittick.com/thebuild`).
 
 ## Canon hierarchy
 
 When details differ, reconcile them in this order:
 
 1. Anna's latest explicit direction
-2. `whitepaper.html`, as the long-form canonical statement
-3. `README.md`, as the concise public profile
-4. Repository description and external profile copy
-
-Time-sensitive language such as **currently working on**, **currently building**, **forthcoming**, product availability, access levels, and external links should be checked each time the canon changes.
-
-## Future update check
-
-When returning to this project:
-
-1. Fetch the GitHub repository and compare its latest commit with baseline `8536c2c`.
-2. Review changes to `whitepaper.html` first.
-3. Reconcile `README.md` against the updated whitepaper without flattening its personal voice.
-4. Verify all external links and published/forthcoming statuses.
-5. Update the baseline commit and audit date in this file.
-
+2. `annachittick.com` live canonical architecture
+3. `whitepaper.html`, as long-form canonical statement
+4. `README.md`, as the concise public profile
+5. Repository description and external profile copy
