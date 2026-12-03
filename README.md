@@ -47,7 +47,7 @@ Founder & Creative Director behind **House of ACIE**
 *Calcifying energetic frameworks and mythic models into usable software, tools, and autonomous engines.*
 
 * **Environments & Frameworks:**
-  * **[OSHS (Operating System for the Human Soul)](https://oshs.online)** — Living, user-led digital architecture mapping behavioural patterns and personal transformation.
+  * **[OSHS (Operating Soul for the Human System)](https://oshs.online)** — Living, user-led digital architecture mapping behavioural patterns and personal transformation.
   * **[MT9 Execution App](https://fracie.online)** — High-precision goal planning and 21-day execution PWA that structures chosen life domains into practical daily momentum.
   * **[Mythos & The 12 Ribs Archetypes](https://annachittick.com/mythos)** — Ananke & Aion (Time and Inevitability) made manifest through the human vessel, exploring fractured vs. cohesive states.
   * **[Luminous Oracle](https://annachittick.com/luminous)** — 10-concept transmutation codex and archetype card system, featuring free live card draws.
